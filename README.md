@@ -1,5 +1,7 @@
 # Chrome Bookmarks Backup to `.md` & `.url`
 
+> **English version:** [README.en.md](README.en.md)
+
 CLI-інструмент на чистому Python для **адитивної синхронізації** вибраних папок із закладок Google Chrome у локальну файлову структуру на Windows у двох форматах одночасно:
 - `.url` — стандартні Windows-ярлики (`[InternetShortcut]`) для миттєвого пошуку й відкриття у браузері подвійним кліком;
 - `.md` — Markdown-нотатки з YAML-метаданими (`title`, `url`, `date_added`, `source`) для баз знань і AI-інструментів.
@@ -67,7 +69,8 @@ python sync_bookmarks.py --folder "AI" --profile "Profile 1" --output "D:\Chrome
 ├── sync_bookmarks.py          # Основний CLI-скрипт
 ├── CHANGELOG.md               # Історія версій
 ├── LICENSE                    # Ліцензія MIT
-└── README.md
+├── README.md                  # Основний README (українською)
+└── README.en.md               # English README
 ```
 
 ## Тестування

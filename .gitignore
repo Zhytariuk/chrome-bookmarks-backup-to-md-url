@@ -7,8 +7,9 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Local chat export excluded from public repository
-Бекап моїх Chrome Bookmarks _Favorites _Закладок _200тис+.md
+# Local context and raw AI chat sessions excluded from public repository
+context/
+context/[Start-Session Gemini-Chat] Бекап моїх Chrome Bookmarks _Favorites _Закладок _200тис+.md
 
 # Exported bookmark archives (never commit personal bookmarks)
 *.url
