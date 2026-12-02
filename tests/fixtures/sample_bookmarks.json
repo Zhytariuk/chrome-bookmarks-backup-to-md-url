@@ -1,0 +1,66 @@
+{
+  "checksum": "test",
+  "roots": {
+    "bookmark_bar": {
+      "children": [
+        {
+          "children": [
+            {
+              "date_added": "13350000000000000",
+              "name": "Example: Guide / Tips?",
+              "type": "url",
+              "url": "https://example.com"
+            },
+            {
+              "date_added": "13350000000000000",
+              "name": "Example: Guide / Tips?",
+              "type": "url",
+              "url": "https://example.com/article"
+            },
+            {
+              "date_added": "0",
+              "name": "CON",
+              "type": "url",
+              "url": "https://reserved.example.org/test(1)"
+            },
+            {
+              "children": [
+                {
+                  "date_added": "13350000000000000",
+                  "name": "Nested [Tool]",
+                  "type": "url",
+                  "url": "https://nested.example.com"
+                }
+              ],
+              "name": "SubFolder",
+              "type": "folder"
+            }
+          ],
+          "name": "AI_Tools",
+          "type": "folder"
+        }
+      ],
+      "name": "Bookmarks bar",
+      "type": "folder"
+    },
+    "other": {
+      "children": [
+        {
+          "children": [
+            {
+              "date_added": "13350000000000000",
+              "name": "Other AI Link",
+              "type": "url",
+              "url": "https://other.example.com"
+            }
+          ],
+          "name": "AI_Tools",
+          "type": "folder"
+        }
+      ],
+      "name": "Other bookmarks",
+      "type": "folder"
+    }
+  },
+  "version": 1
+}

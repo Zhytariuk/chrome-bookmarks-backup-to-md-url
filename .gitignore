@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.pytest_cache/
+
+# Local chat export excluded from public repository
+Бекап моїх Chrome Bookmarks _Favorites _Закладок _200тис+.md
+
+# Exported bookmark archives (never commit personal bookmarks)
+*.url
+Chrome_Archive*/
+test_output/
+
+# OS / Editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
